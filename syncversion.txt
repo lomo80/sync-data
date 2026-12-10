@@ -7603,3 +7603,6 @@ db 1796936899 https://github.com/lomo80/db/releases/download/1796936899/rawdata.
 chunk 1796938520 https://github.com/lomo80/chunk/releases/download/1796938520/data-1796938520.db 8192
 chunk 1796938520 https://github.com/lomo80/chunk/releases/download/1796938520/data-1796938520.json 5416
 db 1796938520 https://github.com/lomo80/db/releases/download/1796938520/rawdata.7z
+chunk 1796940292 https://github.com/lomo80/chunk/releases/download/1796940292/data-1796940292.db 8192
+chunk 1796940292 https://github.com/lomo80/chunk/releases/download/1796940292/data-1796940292.json 6491
+db 1796940292 https://github.com/lomo80/db/releases/download/1796940292/rawdata.7z
